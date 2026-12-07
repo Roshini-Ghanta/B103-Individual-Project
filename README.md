@@ -1,6 +1,6 @@
 # B103-Individual-Project - University Management System
 
-**Student Name:** Roshini Ghanta
+**Student Name:** Roshini Ghanta  
 
 **Student ID:** GH1060113
 
@@ -9,7 +9,7 @@
 
 ## Project Files
 - *university.sql:* Contains Database and Tables creations and Insertion of Sample Data.
-- *queries.sql:* Contains all queries for retrieval, filtering, grouping, joins .etc.
+- *querys.sql:* Contains all queries for retrieval, filtering, grouping, joins .etc.
 - *ER Diagram:* Has a .png image of the ER Diagram showing attributes and relationships between each entity.
 
 
