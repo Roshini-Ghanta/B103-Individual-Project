@@ -78,7 +78,7 @@ CREATE TABLE `enrollment` (
 
 LOCK TABLES `enrollment` WRITE;
 /*!40000 ALTER TABLE `enrollment` DISABLE KEYS */;
-INSERT INTO `enrollment` VALUES (100,201,'Fall',2026,'North Campus'),(101,203,'Summer',2026,'Main Campus'),(102,202,'Summer',2026,'Online'),(103,201,'Fall',2026,'Main Campus'),(104,200,'Winter',2026,'Online');
+INSERT INTO `enrollment` VALUES (100,201,'Fall',2026,'North Campus'),(101,203,'Summer',2026,'Main Campus'),(102,202,'Summer',2025,'Online'),(103,201,'Fall',2026,'Main Campus'),(104,200,'Winter',2026,'Online');
 /*!40000 ALTER TABLE `enrollment` ENABLE KEYS */;
 UNLOCK TABLES;
 
