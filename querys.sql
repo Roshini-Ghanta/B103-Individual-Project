@@ -25,7 +25,7 @@ SELECT COUNT(DISTINCT Campus) FROM enrollment;
 
 -- 6. STRING FUNCTIONS
 SELECT UPPER(Instructor_Email) FROM instructors;
-SELECT CONCAT(First_Name , '' , Last_Name) AS Full_Name FROM student;
+SELECT CONCAT(First_Name , ' ' , Last_Name) AS Full_Name FROM student;
 
 -- 7. DATE TIME FUNCTIONS
 SELECT YEAR(Date_Of_Birth) AS Year FROM student;
